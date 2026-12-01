@@ -4,7 +4,7 @@
 
 **让 OneNote 原生支持 Markdown，内置本地 RAG 知识库与自由模型 AI 对话的桌面增强套件**
 
-[![Release](https://img.shields.io/badge/Version-v1.0.1%20%E5%86%85%E6%B5%8B%E7%89%88-7c3aed?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![Release](https://img.shields.io/badge/Version-v1.0.2%20%E5%86%85%E6%B5%8B%E7%89%88-7c3aed?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 [![License](https://img.shields.io/badge/%E5%86%85%E6%B5%8B%E7%AD%96%E7%95%A5-%E5%85%8D%E8%B4%B9%E7%89%88%EF%BC%88%E5%85%A8%E5%8A%9F%E8%83%BD%E5%BC%80%E6%94%BE%EF%BC%89-2563eb?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%C2%B7%20OneNote%20Desktop-0284c7?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 [![Model Freedom](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E6%94%AF%E6%8C%81-%E4%B8%8D%E7%BB%91%E5%AE%9A%20%C2%B7%20%E6%9C%AC%E5%9C%B0%20%2F%20API%20%E8%87%AA%E7%94%B1%E9%85%8D%E7%BD%AE-16a34a?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
@@ -100,12 +100,12 @@
 
 ## 快速下载与安装
 
-1. 前往 **[Releases 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)** 下载最新的 `NoteRAG-Setup-1.0.1-FreeBeta.exe`（可对照同页 `SHA256SUMS.txt` 用 `Get-FileHash` 校验完整性）。
+1. 前往 **[Releases 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)** 下载最新的 `NoteRAG-Setup-1.0.2-FreeBeta.exe`（可对照同页 `SHA256SUMS.txt` 用 `Get-FileHash` 校验完整性）。
 2. 安装前请先关闭桌面版 OneNote 与旧版 NoteRAG，运行安装程序并保持勾选 **「向 OneNote 注册 NoteRAG 加载项」**。
 3. 打开右侧栏 **「设置」**：填入你习惯使用的模型接口或勾选本机 **Ollama**，点击 **「测试连接」→「💾 保存设置」**。
 4. 切换到 **「知识库」→「🔄 一键增量同步」**，即可开始本地 RAG 检索问答与 Markdown 原生排版。
 
-> 🔄 **老版本在线升级**：已安装 `v1.0.0` 的用户，可在侧边栏 **「设置 → 软件版本与在线更新 → 🔄 检查更新」** 一键下载并升级至 `v1.0.1`。  
+> 🔄 **老版本在线升级**：已安装 `v1.0.0` / `v1.0.1` 的用户，可在侧边栏 **「设置 → 软件版本与在线更新 → 🔄 检查更新」** 一键下载并升级至 `v1.0.2`。  
 > 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（安装完成后亦可查看安装目录下的 `docs\` 使用指引）。
 
 ### 常用快捷键
