@@ -11,7 +11,9 @@
 
 > 🎉 **当前处于公开内测阶段：免费版（内测用户）开放全部功能，无需注册账号、不绑定任何特定 AI 厂商或收费接口，笔记与向量索引全程留在本地！**
 
-**[⬇️ 立即下载最新安装包（Windows 64 位）](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)**
+**[⬇️ 首次安装：下载全量安装包 `NoteRAG-Setup-1.0.3-FreeBeta.exe`（约 178.9 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Setup-1.0.3-FreeBeta.exe)**
+
+**[⚡ 已有旧版升级：下载轻量更新包 `NoteRAG-Update-1.0.3-FreeBeta.exe`（约 6.3 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Update-1.0.3-FreeBeta.exe)** · [查看全部 Release 与校验文件](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.3)
 
 </div>
 
@@ -100,12 +102,20 @@
 
 ## 快速下载与安装
 
-1. 前往 **[Releases 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)** 下载最新的完整安装包 `NoteRAG-Setup-1.0.3-FreeBeta.exe`（可对照同页 `SHA256SUMS.txt` 用 `Get-FileHash` 校验完整性）。
+### 选哪个安装包？（首次安装必看）
+
+| 使用场景 | 下载文件 | 大小 | 说明 | 直链下载 |
+| :--- | :--- | :--- | :--- | :--- |
+| **首次安装 / 干净重装（必选）** | `NoteRAG-Setup-1.0.3-FreeBeta.exe` | 约 178.9 MB | 内置离线 `BGE-Base-zh-v1.5` 向量模型、`llama.cpp` 与本地检索引擎，开箱即用 | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Setup-1.0.3-FreeBeta.exe) |
+| **已安装旧版（v1.0.0–v1.0.2）手动升级** | `NoteRAG-Update-1.0.3-FreeBeta.exe` | 约 6.3 MB | 仅更新主程序、OneNote 加载项与界面资源，保留本机已有模型与索引数据 | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Update-1.0.3-FreeBeta.exe) |
+| **SHA-256 校验文件** | `SHA256SUMS.txt` | 199 B | 可用 `Get-FileHash` 核对安装包完整性 | [查看/下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/SHA256SUMS.txt) |
+
+1. **首次使用**请务必下载完整安装包 [`NoteRAG-Setup-1.0.3-FreeBeta.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Setup-1.0.3-FreeBeta.exe)；若已安装 `v1.0.0` ~ `v1.0.2`，可直接下载并运行 [`NoteRAG-Update-1.0.3-FreeBeta.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.3/NoteRAG-Update-1.0.3-FreeBeta.exe)（约 6.3 MB）完成覆盖升级，无需重新下载 178.9 MB 全量包（亦可前往 [v1.0.3 Release 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.3) 对照 `SHA256SUMS.txt` 校验）。
 2. 安装前请先关闭桌面版 OneNote 与旧版 NoteRAG，运行安装程序并保持勾选 **「向 OneNote 注册 NoteRAG 加载项」**。
 3. 打开右侧栏 **「设置」**：填入你习惯使用的模型接口或勾选本机 **Ollama**，点击 **「测试连接」→「💾 保存设置」**；并按个人习惯勾选「打开 OneNote 自动启动」「关闭 NoteRAG 同时关闭 OneNote」。
 4. 切换到 **「知识库」→「🔄 一键增量同步」**，即可开始本地 RAG 检索问答与 Markdown 原生排版。
 
-> 🔄 **轻量极速在线更新**：已安装 `v1.0.0` ~ `v1.0.2` 且本机已有离线模型与引擎的用户，在 `v1.0.3+` 起在线升级会自动匹配 **~2–4 MB 轻量升级包（`NoteRAG-Update-*-FreeBeta.exe`）**，无需重新下载 180 MB 全量模型包；后台发现新版本还会通过系统托盘气泡非打扰通知。  
+> 🔄 **轻量极速在线更新**：自 `v1.0.3` 起在线更新已支持自动优选 **约 6.3 MB 轻量升级包（`NoteRAG-Update-*-FreeBeta.exe`）**；提示：`v1.0.1` / `v1.0.2` 旧版客户端的「检查更新」仍会按旧逻辑拉取全量安装包，建议本次先手动运行上方 6.3 MB 轻量更新包升级到 `v1.0.3`，后续 `v1.0.4+` 即会自动走轻量增量更新，后台发现新版本还会通过系统托盘气泡非打扰通知。  
 > 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（安装完成后亦可查看安装目录下的 `docs\` 使用指引）。
 
 ### 常用快捷键
