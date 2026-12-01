@@ -6,6 +6,29 @@
 
 ---
 
+## 界面与效果预览
+
+### 1. OneNote 原生「NoteRAG」功能区 · 行内富文本 / 多色提示框 / 任务清单 + AI 侧边栏
+![NoteRAG 原生 Markdown 与功能区展示](images/01-markdown-overview.png)
+
+### 2. 紫底表头表格 · 多语言语法高亮代码框 + AI 页面总结
+![NoteRAG 表格代码框与 AI 总结展示](images/02-table-code-ai-summary.png)
+
+### 3. 本地离线向量知识库与模型配置
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/03-knowledge-base.png" width="320" alt="本地向量知识库管理" /><br />
+      <sub>本地向量知识库：按笔记本查看收录与增量同步状态</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/04-settings.png" width="320" alt="AI 服务与本地向量模型设置" /><br />
+      <sub>系统设置：云端 API / Ollama、BGE 离线 / Qwen3 模型切换</sub>
+    </td>
+  </tr>
+</table>
+
+---
 ## 下载与校验
 
 - **最新版本下载**：[Releases · Latest](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
