@@ -15,6 +15,8 @@
 
 </div>
 
+> ⚠️ **使用提醒**：仅支持 **Office 桌面版 OneNote**（2016 / 2019 / 2021 / 2024 / Microsoft 365），不支持 Windows 商店版（UWP）OneNote；安装前建议先关闭正在运行的 OneNote。
+
 ---
 
 ## 为什么选择 NoteRAG？
