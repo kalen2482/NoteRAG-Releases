@@ -1,116 +1,117 @@
-# NoteRAG Releases
+<div align="center">
 
-**NoteRAG** 是一款专为 **桌面版 Microsoft OneNote** 打造的**本地优先（Local-First）AI 个人知识库与原生 Markdown / Notion 组件增强套件**。
+# NoteRAG
 
-本仓库仅用于托管 NoteRAG 官方发行安装包（`免费版（内测用户）`）、`SHA256SUMS.txt` 校验文件及版本更新说明，客户端内置在线更新也直接对接本仓库。
+**让 OneNote 原生支持 Markdown，内置本地 RAG 知识库与自由模型 AI 对话的桌面增强套件**
 
----
+[![Release](https://img.shields.io/badge/Version-v1.0.1%20%E5%86%85%E6%B5%8B%E7%89%88-7c3aed?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![License](https://img.shields.io/badge/%E5%86%85%E6%B5%8B%E7%AD%96%E7%95%A5-%E5%85%8D%E8%B4%B9%E7%89%88%EF%BC%88%E5%85%A8%E5%8A%9F%E8%83%BD%E5%BC%80%E6%94%BE%EF%BC%89-2563eb?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%C2%B7%20OneNote%20Desktop-0284c7?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![Model Freedom](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E6%94%AF%E6%8C%81-%E4%B8%8D%E7%BB%91%E5%AE%9A%20%C2%B7%20%E6%9C%AC%E5%9C%B0%20%2F%20API%20%E8%87%AA%E7%94%B1%E9%85%8D%E7%BD%AE-16a34a?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 
-## 界面与效果预览
+> 🎉 **当前处于公开内测阶段：免费版（内测用户）开放全部功能，无需注册账号、不绑定任何特定 AI 厂商或收费接口，笔记与向量索引全程留在本地！**
 
-### 1. OneNote 原生「NoteRAG」功能区 · 行内富文本 / 多色提示框 / 任务清单 + AI 侧边栏
-![NoteRAG 原生 Markdown 与功能区展示](images/01-markdown-overview.png)
+**[⬇️ 立即下载最新安装包（Windows 64 位）](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)**
 
-### 2. 紫底表头表格 · 多语言语法高亮代码框 + AI 页面总结
-![NoteRAG 表格代码框与 AI 总结展示](images/02-table-code-ai-summary.png)
-
-### 3. 本地离线向量知识库与模型配置
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="images/03-knowledge-base.png" width="320" alt="本地向量知识库管理" /><br />
-      <sub>本地向量知识库：按笔记本查看收录与增量同步状态</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="images/04-settings.png" width="320" alt="AI 服务与本地向量模型设置" /><br />
-      <sub>系统设置：云端 API / Ollama、BGE 离线 / Qwen3 模型切换</sub>
-    </td>
-  </tr>
-</table>
-
----
-## 下载与校验
-
-- **最新版本下载**：[Releases · Latest](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
-- **安装包文件名**：`NoteRAG-Setup-<version>-FreeBeta.exe`
-- **SHA-256 完整性校验**：每个 Release 均附带 `SHA256SUMS.txt`，可在 PowerShell 中核对：
-
-```powershell
-Get-FileHash .\NoteRAG-Setup-1.0.1-FreeBeta.exe -Algorithm SHA256
-```
+</div>
 
 ---
 
-## 核心特性
+## 为什么选择 NoteRAG？
 
-1. **本地优先 AI 知识库与精准溯源问答**：
-   - 安装包内置 **`BGE-Base-zh-v1.5`** 离线中文向量模型与 `llama.cpp` 推理组件，开箱无需联网即可完成本地向量化；同时支持可选 **`Qwen3-Embedding-0.6B`** 或自定义云端 Embedding 服务。
-   - 支持 **全部笔记 / 当前页** 双问答作用域；每条回答底部均带 **「📄 来源笔记 ↗」**，点击即可直接激活已有 OneNote 窗口并跳转到原文页；还支持 **「⬅ 插入到笔记」** 以原生排版直接写回 OneNote。
-2. **OneNote 功能区原生「NoteRAG」四大功能组**：
-   - **AI 笔记助手**：AI 侧边栏、总结本页、提取待办、AI 润色。
-   - **Markdown 原生支持**：实时 Markdown（按回车原地转为标题/列表/待办/表格/提示块/代码框/公式）、粘贴 MD（`Ctrl+Shift+V`）、选区转排版（`Ctrl+Shift+M`）、复制为 MD（`Ctrl+Shift+C`）。
-   - **Notion 快捷组件**：语法高亮代码框（Python / SQL / JS / C# / Shell）、信息/警告提示框、紫底表头漂亮表格、页内目录。
-   - **整理与系统**：一键合并碎断行、增量同步知识库、加载项自检与修复。
-3. **现代 WebView2 侧边栏与多屏磁吸**：
-   - 支持左右吸附桌面版 OneNote、混合 DPI 多屏适配、浅/深色主题自动跟随、实时显示 `分区 › 页名` 面包屑。
-4. **隐私与安全**：
-   - 本地知识库索引与 Markdown 副本均保存在本机；API Key 与本地引擎口令使用 Windows **DPAPI** 加密存储；支持配置本机 **Ollama** 全离线运行。
-5. **在线更新与一键诊断**：
-   - 设置页一键检查 GitHub Releases 更新并自动校验 SHA-256 升级；提供 **「🩺 一键诊断」+「📋 一键复制」** 生成脱敏环境排障报告。
+用桌面版 OneNote 记技术笔记、沉淀资料库，最头疼的往往不是「写不下」，而是 **原生不支持 Markdown、历史笔记跨本检索困难、以及 AI 工具经常把你锁死在某一家收费模型上**：
+
+| 痛点场景 | 传统 OneNote / 插件体验 | NoteRAG 体验 |
+| :--- | :--- | :--- |
+| **写 Markdown 排版** | 原生不支持 Markdown，代码没高亮、表格难对齐、待办要手点 | **完整原生支持**：敲回车实时转排版、`Ctrl+Shift+V` 整篇粘贴直出原生格式、`Ctrl+Shift+C` 反向导出 MD |
+| **查找历史笔记（RAG）** | 只能关键词精确匹配，换个问法就搜不到关联资料 | **本地离线 RAG 知识库**：内置 `BGE-Base-zh-v1.5` 向量索引与混合检索，语义问答直达原文页 |
+| **AI 对话与写作闭环** | 复制笔记去网页聊天，生成后再手动调格式粘回 OneNote | **右侧原生侧边栏联动**：支持「全部笔记 / 当前页」问答、总结本页、提取待办，回答 **一键原生写回光标处** |
+| **模型锁定与费用顾虑** | 强绑定指定官方 API，不支持第三方中转或内网本地大模型 | **完全开放，绝不绑定**：任意 OpenAI 兼容 API（填 `Base URL + Key + 模型名`）或本机 **Ollama** 全离线随便切 |
+| **数据隐私与多屏体验** | 上传笔记到第三方云端索引；切屏还要手动拖拽调整窗口 | **笔记正文不出本机**，凭据由 Windows **DPAPI** 加密存储；支持左右磁吸贴靠 OneNote 与多屏 DPI 适配 |
 
 ---
 
-## 系统要求
+## 核心界面一览
 
-| 项目 | 最低 / 推荐配置 |
-| :--- | :--- |
-| **操作系统** | Windows 10（1809+）或 Windows 11（64 位 x64） |
-| **OneNote 版本** | **Office 桌面版 OneNote**（2016 / 2019 / 2021 / 2024 / Microsoft 365；**不支持**商店版 UWP OneNote） |
-| **运行库** | .NET Framework 4.6.2+（推荐 4.8/4.8.1）与 Microsoft Edge WebView2 Runtime |
-| **CPU** | 支持 AVX2 指令集的 x64 处理器（不支持时可使用云端 Embedding 或 Ollama） |
-| **大模型接口** | OpenAI 兼容云端 API（默认支持 DeepSeek）或本机 Ollama |
+### 1. 让 OneNote 原生支持 Markdown & 顶部四大功能组
+打开桌面版 OneNote，顶部自动集成 **「NoteRAG」** 原生选项卡（AI 笔记助手 / Markdown 支持 / 快捷组件 / 整理与系统）：
+- **回车即转 & 快捷键全覆盖**：支持 `#` 多级标题、`==高亮==`、`++下划线++`、`[[快捷键徽章]]`、上下标、**4 色 Notion 风格 Callout 提示框**、**原生待办复选框**、嵌套列表与分割线；
+- 转换后全部是 **OneNote 原生组件**，随时可直接二次编辑，告别贴图或假样式。
+
+![NoteRAG 原生 Markdown 与功能区展示](./images/01-markdown-overview.png)
 
 ---
 
-## 安装与快速上手
+### 2. 紫底表头表格、语法高亮代码框 + AI 对话与页面总结
+- **粘贴即美化（`Ctrl+Shift+V`）**：把网页、Git 文档或大模型生成的 Markdown 整篇粘入 OneNote，自动生成 **紫底表头结构化表格**、**多语言语法高亮代码框**（Python / SQL / JS / C# / Shell 等）与 **公式卡片**；
+- **右侧 AI 对话随时辅助**：支持「总结本页」「提取待办」「润色排版」「关联旧笔记」，回答底部点击 **「📄 来源笔记 ↗」** 自动激活已有 OneNote 窗口并跳转到原文页，点 **「⬅ 插入到笔记」** 直接原生写回。
 
-1. **安装前先关闭** 正在运行的桌面版 OneNote 与旧版 NoteRAG。
-2. 运行下载的 `NoteRAG-Setup-1.0.1-FreeBeta.exe`，保持勾选 **「向 OneNote 注册 NoteRAG 加载项」**，按向导完成安装。
-3. 打开 **「设置 → AI 对话模型服务」** 填写你的 API Key（或勾选本机 Ollama）并点击 **「测试连接」→「保存设置」**。
-4. 打开 **「知识库 → 一键增量同步」** 完成本地索引，即可在右侧栏或 OneNote 顶部 **`NoteRAG`** 选项卡开始使用。
+![NoteRAG 表格代码框与 AI 总结展示](./images/02-table-code-ai-summary.png)
+
+---
+
+### 3. 本地优先 RAG 知识库：笔记数据与向量索引全留本机
+按笔记本维度统计收录与索引状态，支持 **「一键增量同步」**（未修改页面自动跳过）与全量重建。内置 `BGE-Base-zh-v1.5` 离线中文向量模型与 `llama.cpp` 推理组件，不联网也能跑；若 `Program Files` 权限受限，数据目录自动兜底至 `%LOCALAPPDATA%\NoteRAG\engine-data\`。
+
+<div align="center">
+  <img src="./images/03-knowledge-base.png" width="340" alt="本地向量知识库管理" />
+</div>
+
+---
+
+### 4. 模型完全自由：自定义云端 API、本地大模型全支持，绝不绑定
+你可以完全掌控使用的模型后端，**任何一方都不锁定**：
+- **AI 对话模型**：
+  - **任意云端 / 中转 API**：自由配置 `Base URL`、`API Key` 与模型 ID，全面兼容 OpenAI、DeepSeek、通义千问、智谱 GLM、Claude 兼容中转、OneAPI / NewAPI 等；
+  - **本机大模型（Ollama）**：勾选「改用本机 Ollama」，零 API Key 费用，彻底离线运行 Llama、Qwen、DeepSeek-R1 等本地模型。
+- **RAG 向量（Embedding）模型**：
+  - 安装包预置 **`BGE-Base-zh-v1.5`**（约 105 MB，开箱即用）；
+  - 可选 **`Qwen3-Embedding-0.6B`**（高精度中文/技术检索）或 **自定义远端 Embedding 接口**。
+- **凭据加密与安全**：所有 Key 与口令仅通过 Windows **DPAPI** 加密保存在本机，永不上传；内置 GitHub Releases 在线更新与 **「🩺 一键诊断 → 📋 一键复制」** 脱敏排障工具。
+
+<div align="center">
+  <img src="./images/04-settings.png" width="340" alt="自由配置云端 API、本地 Ollama 与向量模型" />
+</div>
+
+---
+
+## 模型自定义与系统要求
+
+### 开放式模型兼容矩阵
+
+| 能力模块 | 支持方案 | 说明 |
+| :--- | :--- | :--- |
+| **AI 对话模型** | **自定义 OpenAI 兼容 API** | 任意 `Base URL` + `API Key` + 模型名（DeepSeek / OpenAI / 中转站 / 企业私有网关） |
+| **AI 对话模型** | **本机 Ollama 大模型** | 勾选「改用本机 Ollama」，默认 `http://127.0.0.1:11434`，内网/断网可用 |
+| **本地 RAG 向量** | **内置 `BGE-Base-zh-v1.5`** | 随安装包预置离线运行，笔记正文与向量均不出本机 |
+| **高精度 RAG 向量** | **可选 `Qwen3-Embedding-0.6B`** | 适合长技术文档与复杂表格检索，按需自动下载模型权重并校验 SHA-256 |
+| **云端 RAG 向量** | **自定义远端 Embedding 服务** | 可填写第三方 OpenAI 兼容 `/embeddings` 接口与自定义维度 |
+
+### 运行环境要求
+
+- **系统**：Windows 10（1809+）/ Windows 11，**64 位（x64）**
+- **OneNote**：**Microsoft OneNote 桌面版**（Office 2016 / 2019 / 2021 / 2024 / Microsoft 365；不支持商店版 UWP）
+- **运行时**：.NET Framework 4.6.2+（推荐 4.8 / 4.8.1）与 Microsoft Edge WebView2 Runtime
+- **硬件**：支持 AVX2 的 x64 处理器（无 AVX2 时可切至云端 Embedding 或 Ollama），建议 8 GB 及以上内存
+
+---
+
+## 快速下载与安装
+
+1. 前往 **[Releases 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)** 下载最新的 `NoteRAG-Setup-1.0.1-FreeBeta.exe`（可对照同页 `SHA256SUMS.txt` 用 `Get-FileHash` 校验完整性）。
+2. 安装前请先关闭桌面版 OneNote 与旧版 NoteRAG，运行安装程序并保持勾选 **「向 OneNote 注册 NoteRAG 加载项」**。
+3. 打开右侧栏 **「设置」**：填入你习惯使用的模型接口或勾选本机 **Ollama**，点击 **「测试连接」→「💾 保存设置」**。
+4. 切换到 **「知识库」→「🔄 一键增量同步」**，即可开始本地 RAG 检索问答与 Markdown 原生排版。
+
+> 🔄 **老版本在线升级**：已安装 `v1.0.0` 的用户，可在侧边栏 **「设置 → 软件版本与在线更新 → 🔄 检查更新」** 一键下载并升级至 `v1.0.1`。  
+> 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（安装完成后亦可查看安装目录下的 `docs\` 使用指引）。
 
 ### 常用快捷键
 
-- `Ctrl + Shift + V`：将剪贴板 Markdown 以原生样式粘贴进 OneNote
-- `Ctrl + Shift + M`：将选中的原始 Markdown 文本转为原生排版
-- `Ctrl + Shift + C`：将当前 OneNote 页面反向导出并复制为 Markdown
+- `Ctrl + Shift + V`：将剪贴板 Markdown 以原生标题 / 紫底表格 / 语法高亮代码框粘入 OneNote
+- `Ctrl + Shift + M`：将选中的原始 Markdown 段落原地转为原生排版
+- `Ctrl + Shift + C`：将当前 OneNote 页面反向复制导出为干净 Markdown
 
 ---
 
-## 在线更新与问题反馈（一键诊断）
-
-- **在线升级**：已安装 `v1.0.0` 的内测用户，请打开侧边栏 **「设置 → 软件版本与在线更新 → 🔄 检查更新 → ⬇️ 下载并安装更新」**，即可自动升级至 `v1.0.1`。
-- **问题反馈**：若遇到任何启动或加载项异常，请进入 **「设置 → 外观、诊断与合规信息 → 🩺 一键诊断 → 📋 一键复制」**，将复制出的脱敏诊断信息发给我们（报告已自动剥离笔记内容、API Key 与所有密钥）。
-
----
-
-## 常见问题
-
-1. **OneNote 顶部没有出现 `NoteRAG` 选项卡？**
-   - 确认使用的是 **Office 桌面版 OneNote**（非商店版），然后在侧边栏 **「设置 → 🔧 一键修复加载项」** 点击修复后重启 OneNote。
-2. **提示本地引擎退出码 2？**
-   - 请升级至 **`v1.0.1`** 或以上版本（已内置分词词典并支持受限安装目录自动兜底至 `%LOCALAPPDATA%\NoteRAG\engine-data\`）。
-3. **卸载会删除我的笔记吗？**
-   - 不会。卸载仅清理空目录，不会删除你的 OneNote 笔记、导出副本或非空本地知识库。
-
----
-
-## 更新日志
-
-### v1.0.1（免费版 · 内测用户）
-- **修复**：内置 `gojieba` 分词词典并在启动时自动注入 `JIEBA_DICT_DIR`（含中文路径 8.3 短路径兼容），彻底解决部分电脑本地引擎因缺少词典路径而 `panic` 秒退（退出码 2）的问题。
-- **加固**：新增数据目录写权限探测与 `%LOCALAPPDATA%\NoteRAG\engine-data\` 自动兜底机制，实时采集脱敏 `engine.log` 与准确错误原因。
-- **新增**：设置页 **「🩺 一键诊断」** 与 **「📋 一键复制」** 功能。
-
-### v1.0.0（免费版 · 内测用户首发）
-- 首发 `免费版（内测用户）`，内置 `BGE-Base-zh-v1.5` 离线向量库、GitHub Releases 在线更新、OneNote 原生加载项与实时 Markdown 引擎。
+> 💬 使用过程中遇到问题、引擎启动异常或有功能建议，欢迎使用软件内 **「🩺 一键诊断 → 📋 一键复制」** 后在本仓库提交 [Issue](https://github.com/kalen2482/NoteRAG-Releases/issues)！
