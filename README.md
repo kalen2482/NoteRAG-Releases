@@ -124,7 +124,6 @@
 - `Ctrl + Shift + M`：将选中的原始 Markdown 段落原地转为原生排版
 - `Ctrl + Shift + C`：将当前 OneNote 页面反向复制导出为干净 Markdown
 
----
 
 ---
 
