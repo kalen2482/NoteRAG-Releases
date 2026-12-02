@@ -42,7 +42,7 @@
 - **回车即转 & 快捷键全覆盖**：支持 `#` 多级标题、`==高亮==`、`++下划线++`、`[[快捷键徽章]]`、上下标、**4 色 Notion 风格 Callout 提示框**、**原生待办复选框**、嵌套列表与分割线；
 - 转换后全部是 **OneNote 原生组件**，随时可直接二次编辑，告别贴图或假样式。
 
-![NoteRAG 原生 Markdown 与功能区展示](./docs/images/01-markdown-overview.png)
+![NoteRAG 原生 Markdown 与功能区展示](./images/01-markdown-overview.png)
 
 ---
 
@@ -50,7 +50,7 @@
 - **粘贴即美化（`Ctrl+Shift+V`）**：把网页、Git 文档或大模型生成的 Markdown 整篇粘入 OneNote，自动生成 **紫底表头结构化表格**、**多语言语法高亮代码框**（Python / SQL / JS / C# / Shell 等）与 **公式卡片**；
 - **右侧 AI 对话随时辅助**：支持「总结本页」「提取待办」「润色排版」「关联旧笔记」，回答底部点击 **「📄 来源笔记 ↗」** 自动激活已有 OneNote 窗口并跳转到原文页，点 **「⬅ 插入到笔记」** 直接原生写回。
 
-![NoteRAG 表格代码框与 AI 总结展示](./docs/images/02-table-code-ai-summary.png)
+![NoteRAG 表格代码框与 AI 总结展示](./images/02-table-code-ai-summary.png)
 
 ---
 
@@ -58,7 +58,7 @@
 按笔记本维度统计收录与索引状态，支持 **「一键增量同步」**（未修改页面自动跳过）与全量重建。内置 `BGE-Base-zh-v1.5` 离线中文向量模型与 `llama.cpp` 推理组件，不联网也能跑；若 `Program Files` 权限受限，数据目录自动兜底至 `%LOCALAPPDATA%\NoteRAG\engine-data\`。
 
 <div align="center">
-  <img src="./docs/images/03-knowledge-base.png" width="340" alt="本地向量知识库管理" />
+  <img src="./images/03-knowledge-base.png" width="340" alt="本地向量知识库管理" />
 </div>
 
 ---
@@ -74,7 +74,7 @@
 - **凭据加密与安全**：所有 Key 与口令仅通过 Windows **DPAPI** 加密保存在本机，永不上传；内置 GitHub Releases 在线更新与 **「🩺 一键诊断 → 📋 一键复制」** 脱敏排障工具。
 
 <div align="center">
-  <img src="./docs/images/04-settings.png" width="340" alt="自由配置云端 API、本地 Ollama 与向量模型" />
+  <img src="./images/04-settings.png" width="340" alt="自由配置云端 API、本地 Ollama 与向量模型" />
 </div>
 
 ---
@@ -116,7 +116,7 @@
 4. 切换到 **「知识库」→「🔄 一键增量同步」**，即可开始本地 RAG 检索问答与 Markdown 原生排版。
 
 > 🔄 **轻量极速在线更新**：自 `v1.0.3` 起在线更新已支持自动优选 **约 6.4 MB 轻量升级包（`NoteRAG-Update-*-FreeBeta.exe`）**；`v1.0.3+` 用户点击「检查更新」即自动走轻量增量更新，而 `v1.0.0` ~ `v1.0.2` 旧版客户端的「检查更新」仍按旧逻辑拉取全量安装包，建议先手动运行上方 6.4 MB 轻量更新包升级到 `v1.0.6`。后台发现新版本还会通过系统托盘气泡非打扰通知。  
-> 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（[详细配置指引](./docs/NoteRAG-安装与首次配置指引-v1.0.0.md)）。
+> 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（安装完成后亦可查看安装目录下的 `docs\` 使用指引）。
 
 ### 常用快捷键
 
@@ -126,19 +126,6 @@
 
 ---
 
-## 开发者构建、测试与打包
+---
 
-> [!NOTE]
-> 主程序与 COM 加载项严格使用 Windows 内置 `.NET Framework 4.0.30319`（`csc.exe`）编译，代码需保持 **C# 5.0** 语法；`weknora\` 引擎二进制及模型权重等大体积资产未纳入 Git（见 `.gitignore`）。
-
-```powershell
-# 1. 编译 NoteRAG.exe 与 NoteRAG.Connect.dll（纯代码 No-PIA COM）
-powershell -NoProfile -ExecutionPolicy Bypass -File .\noterag\build.ps1
-
-# 2. 运行全部核心无界面回归测试（务必从仓库根目录执行，当前共 203 项）
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\qa\run_core_tests.ps1
-
-# 3. 使用 Inno Setup 6 打包全量安装包（及 /DUpdateOnly=1 轻量更新包）并生成 SHA-256 校验文件
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" .\installer\NoteRAG.iss
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DUpdateOnly=1 .\installer\NoteRAG.iss
-```
+如有使用问题或建议，欢迎在 [Issues](https://github.com/kalen2482/NoteRAG-Releases/issues) 中反馈。
