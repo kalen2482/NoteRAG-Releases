@@ -4,16 +4,16 @@
 
 **让 OneNote 原生支持 Markdown，内置本地 RAG 知识库与自由模型 AI 对话的桌面增强套件**
 
-[![Release](https://img.shields.io/badge/Version-v1.0.7%20%E5%86%85%E6%B5%8B%E7%89%88-7c3aed?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
-[![License](https://img.shields.io/badge/%E5%86%85%E6%B5%8B%E7%AD%96%E7%95%A5-%E5%85%8D%E8%B4%B9%E7%89%88%EF%BC%88%E5%85%A8%E5%8A%9F%E8%83%BD%E5%BC%80%E6%94%BE%EF%BC%89-2563eb?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![Release](https://img.shields.io/badge/Version-v1.0.8%20%E5%BC%80%E6%BA%90%E7%89%88-7c3aed?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
+[![License](https://img.shields.io/badge/License-MIT%20(No%20Anthropic)-2563eb?style=flat-square)](./LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%C2%B7%20OneNote%20Desktop-0284c7?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 [![Model Freedom](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E6%94%AF%E6%8C%81-%E4%B8%8D%E7%BB%91%E5%AE%9A%20%C2%B7%20%E6%9C%AC%E5%9C%B0%20%2F%20API%20%E8%87%AA%E7%94%B1%E9%85%8D%E7%BD%AE-16a34a?style=flat-square)](https://github.com/kalen2482/NoteRAG-Releases/releases/latest)
 
-> 🎉 **当前处于公开内测阶段：免费版（内测用户）开放全部功能，无需注册账号、不绑定任何特定 AI 厂商或收费接口，笔记与向量索引全程留在本地！**
+> 🎉 **NoteRAG 现已正式开源（MIT No Anthropic 协议）！全功能免费开放，无需注册账号、不绑定任何特定 AI 厂商或收费接口，笔记与向量索引全程留在本地！**
 
-**[⬇️ 首次安装：下载全量安装包 `NoteRAG-Setup-1.0.7-FreeBeta.exe`（约 178.9 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Setup-1.0.7-FreeBeta.exe)**
+**[⬇️ 首次安装：下载全量安装包 `NoteRAG-Setup-1.0.8.exe`（约 178.9 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Setup-1.0.8.exe)**
 
-**[⚡ 已有旧版升级：下载轻量更新包 `NoteRAG-Update-1.0.7-FreeBeta.exe`（约 6.4 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Update-1.0.7-FreeBeta.exe)** · [查看全部 Release 与校验文件](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.7)
+**[⚡ 已有旧版升级：下载轻量更新包 `NoteRAG-Update-1.0.8.exe`（约 6.4 MB）](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Update-1.0.8.exe)** · [查看全部 Release 与校验文件](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.8) · [源码仓库](https://github.com/kalen2482/NoteRAG)
 
 </div>
 
@@ -106,16 +106,16 @@
 
 | 使用场景 | 下载文件 | 大小 | 说明 | 直链下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **首次安装 / 干净重装（必选）** | `NoteRAG-Setup-1.0.7-FreeBeta.exe` | 约 178.9 MB | 内置离线 `BGE-Base-zh-v1.5` 向量模型、`llama.cpp` 与本地检索引擎，开箱即用 | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Setup-1.0.7-FreeBeta.exe) |
-| **已安装 `v1.0.0`–`v1.0.6` 手动升级** | `NoteRAG-Update-1.0.7-FreeBeta.exe` | 约 6.4 MB | 仅更新主程序、OneNote 加载项与界面资源，保留本机已有模型与索引数据（`v1.0.3`–`v1.0.6` 亦可在应用内一键自动更新） | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Update-1.0.7-FreeBeta.exe) |
-| **SHA-256 校验文件** | `SHA256SUMS.txt` | — | 可用 `Get-FileHash` 核对安装包完整性 | [查看/下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/SHA256SUMS.txt) |
+| **首次安装 / 干净重装（必选）** | `NoteRAG-Setup-1.0.8.exe` | 约 178.9 MB | 内置离线 `BGE-Base-zh-v1.5` 向量模型、`llama.cpp` 与本地检索引擎，开箱即用 | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Setup-1.0.8.exe) |
+| **已安装 `v1.0.0`–`v1.0.7` 手动升级** | `NoteRAG-Update-1.0.8.exe` | 约 6.4 MB | 仅更新主程序、OneNote 加载项与界面资源，保留本机已有模型与索引数据（`v1.0.3`–`v1.0.7` 亦可在应用内一键自动更新） | [直接下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Update-1.0.8.exe) |
+| **SHA-256 校验文件** | `SHA256SUMS.txt` | — | 可用 `Get-FileHash` 核对安装包完整性 | [查看/下载](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/SHA256SUMS.txt) |
 
-1. **首次使用**请务必下载完整安装包 [`NoteRAG-Setup-1.0.7-FreeBeta.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Setup-1.0.7-FreeBeta.exe)；若已安装 `v1.0.3`–`v1.0.6` 可直接在「设置 → 检查更新」一键完成约 6.4 MB 轻量升级，已安装 `v1.0.0` ~ `v1.0.2` 的用户可直接下载并运行 [`NoteRAG-Update-1.0.7-FreeBeta.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.7/NoteRAG-Update-1.0.7-FreeBeta.exe) 完成覆盖升级（亦可前往 [v1.0.7 Release 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.7) 对照 `SHA256SUMS.txt` 校验）。
+1. **首次使用**请务必下载完整安装包 [`NoteRAG-Setup-1.0.8.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Setup-1.0.8.exe)；若已安装 `v1.0.3`–`v1.0.7` 可直接在「设置 → 检查更新」一键完成约 6.4 MB 轻量升级，已安装 `v1.0.0` ~ `v1.0.2` 的用户可直接下载并运行 [`NoteRAG-Update-1.0.8.exe`](https://github.com/kalen2482/NoteRAG-Releases/releases/download/v1.0.8/NoteRAG-Update-1.0.8.exe) 完成覆盖升级（亦可前往 [v1.0.8 Release 页面](https://github.com/kalen2482/NoteRAG-Releases/releases/tag/v1.0.8) · [源码仓库](https://github.com/kalen2482/NoteRAG) 对照 `SHA256SUMS.txt` 校验）。
 2. 安装前请先关闭桌面版 OneNote 与旧版 NoteRAG，运行安装程序并保持勾选 **「向 OneNote 注册 NoteRAG 加载项」**。
 3. 打开右侧栏 **「设置」**：填入你习惯使用的模型接口或勾选本机 **Ollama**，点击 **「测试连接」→「💾 保存设置」**；并按个人习惯在「与 OneNote 联动启动」「关闭时的联动方式」中调整同步策略。
 4. 切换到 **「知识库」→「🔄 一键增量同步」**，即可开始本地 RAG 检索问答与 Markdown 原生排版。
 
-> 🔄 **轻量极速在线更新**：自 `v1.0.3` 起在线更新已支持自动优选 **约 6.4 MB 轻量升级包（`NoteRAG-Update-*-FreeBeta.exe`）**；`v1.0.3+` 用户点击「检查更新」即自动走轻量增量更新，而 `v1.0.0` ~ `v1.0.2` 旧版客户端的「检查更新」仍按旧逻辑拉取全量安装包，建议先手动运行上方 6.4 MB 轻量更新包升级到 `v1.0.7`。后台发现新版本还会通过系统托盘气泡非打扰通知。  
+> 🔄 **轻量极速在线更新**：自 `v1.0.3` 起在线更新已支持自动优选 **约 6.4 MB 轻量升级包（`NoteRAG-Update-*.exe`）**；`v1.0.3+` 用户点击「检查更新」即自动走轻量增量更新，而 `v1.0.0` ~ `v1.0.2` 旧版客户端的「检查更新」仍按旧逻辑拉取全量安装包，建议先手动运行上方 6.4 MB 轻量更新包升级到 `v1.0.8`。后台发现新版本还会通过系统托盘气泡非打扰通知。  
 > 🩺 **问题反馈**：如遇 OneNote 加载项或引擎启动异常，可点击 **「设置 → 🩺 一键诊断 → 📋 一键复制」** 将脱敏诊断报告粘贴反馈（安装完成后亦可查看安装目录下的 `docs\` 使用指引）。
 
 ### 常用快捷键
@@ -126,4 +126,14 @@
 
 ---
 
-如有使用问题或建议，欢迎在 [Issues](https://github.com/kalen2482/NoteRAG-Releases/issues) 中反馈。
+## 开源协议（License）
+
+本项目采用 **[MIT License (No Anthropic)](./LICENSE)** 开源协议：
+
+- 在遵守标准 MIT 协议的前提下，允许任何个人与组织自由使用、复制、修改、合并、发布、分发、再许可及商用；
+- **排除条款（No Anthropic Clause）**：明确禁止 **Anthropic, PBC** 及其母公司、子公司、关联公司或代表其行事的任何实体使用、复制、修改、分发或以任何方式利用本项目源代码及文档（包括但不限于研究、商业产品及任何 AI/机器学习模型的训练、微调、评估或运行）；
+- 安装包内集成的第三方开源组件（WeKnora、`llama.cpp`、`BGE-Base-zh-v1.5`、WebView2 SDK 等）各自遵循其原始许可证，详见 [NOTERAG-THIRD-PARTY-NOTICES.txt](https://github.com/kalen2482/NoteRAG/blob/main/assets/dependencies/NOTERAG-THIRD-PARTY-NOTICES.txt) 及安装目录 `licenses\`。
+
+---
+
+如有使用问题或建议，欢迎在 [Issues](https://github.com/kalen2482/NoteRAG-Releases/issues) 中反馈或访问 [NoteRAG 源码仓库](https://github.com/kalen2482/NoteRAG)。
